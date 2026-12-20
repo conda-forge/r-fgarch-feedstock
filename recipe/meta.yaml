@@ -3,7 +3,7 @@
 
 package:
   name: r-fgarch
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ecd8e673f2303aaba02c9a8d3408369a6992d68ac7fc2a181fe522d299dbdecd
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
